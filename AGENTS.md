@@ -6,7 +6,7 @@ Stable rules only — do not add drifting counts or dated measurements here.
 ## Layout
 
 Top-level directories: data/, docs/, lib/, locale/, scripts/, skills/, test/
-Key files: package.json, cordis.patch.yml, tsconfig.json, README.md
+Key files: package.json, cordis.patch.yml, tsconfig.json, AGENTS.md, README.md
 
 Source lives under src/ (or the entry declared in package.json exports); tests live under test/ or tests/.
 
