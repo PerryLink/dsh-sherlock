@@ -5,3 +5,4 @@ coverage/
 .npmrc
 .DS_Store
 test/.tmp/
+.tmp/
