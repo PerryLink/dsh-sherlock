@@ -37,7 +37,7 @@
   "scripts": {
     "coverage": "node --test --experimental-test-coverage test/*.test.js",
     "test": "node --test test/*.test.js",
-    "check": "node scripts/validate-data.mjs",
+    "check": "node scripts/validate-data.mjs && npm run typecheck && npm run lint && npm test && npm run pack:check",
     "typecheck": "tsc -p tsconfig.json",
     "lint": "oxlint lib scripts test index.js",
     "gate": "npm run check && npm run typecheck && npm run lint && npm test && npm run pack:check",
