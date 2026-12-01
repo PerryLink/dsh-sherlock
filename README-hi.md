@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-sherlock-hero-en-dark.webp">
-  <img src="docs/assets/dsh-sherlock-hero-en-light.webp" width="100%" alt="dsh-sherlock: एक ही घटना के लिए दो अलग तारीखों का दावा — E event 2024-03-15 (a.example) और 2024-03-20 (b.example) — hard_time blocking विरोध बनता है, जिसकी एविडेंस band low और स्थिति contested है; दाईं ओर विरोध की id, पाँच रिपोर्ट फ़ाइलें और समाधान के विकल्प हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-hero-en-light.webp" width="100%" alt="dsh-sherlock: एक ही घटना के लिए दो अलग तारीखों का दावा — E event 2024-03-15 (a.example) और 2024-03-20 (b.example) — hard_time blocking विरोध बनता है, जिसकी एविडेंस band low और स्थिति contested है; दाईं ओर विरोध की id, पाँच रिपोर्ट फ़ाइलें और समाधान के विकल्प हैं">
 </picture>
 
 # dsh-sherlock
@@ -69,8 +69,8 @@
 नकारात्मक निष्कर्ष के लिए कवरेज वक्तव्य आवश्यक है: क्या खोजा गया, कहाँ, किस समय-खिड़की/भाषा/डोमेन दायरे में, कब, कितने परिणाम, और क्या पहुँच से बाहर था। `not checked`, `checked and not found`, `unreachable` और `insufficient evidence` अलग-अलग हैं।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-sherlock-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-sherlock-flow-v5-light.svg" width="100%" alt="dsh-sherlock संरचना: एक सार्वजनिक URL को SHA-256 के साथ स्नैपशॉट में फ़्रीज़ किया जाता है, उसकी घोषित तारीख़ें पाँच घड़ियों और T-S-C-E वेक्टर वाले मूल दावे बनती हैं, और नियतात्मक विश्लेषण स्थानीय रिपोर्ट लिखने से पहले विरोध, अंतराल और कवरेज निकालता है; टूल कभी तारीख़ नहीं चुनता">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-flow-v5-light.svg" width="100%" alt="dsh-sherlock संरचना: एक सार्वजनिक URL को SHA-256 के साथ स्नैपशॉट में फ़्रीज़ किया जाता है, उसकी घोषित तारीख़ें पाँच घड़ियों और T-S-C-E वेक्टर वाले मूल दावे बनती हैं, और नियतात्मक विश्लेषण स्थानीय रिपोर्ट लिखने से पहले विरोध, अंतराल और कवरेज निकालता है; टूल कभी तारीख़ नहीं चुनता">
 </picture>
 
 *संरचना: इनजेस्ट → दावा → विश्लेषण; `conflicts[]`, `gaps[]` और `coverage` नियतात्मक रूप से गणना किए जाते हैं, और पाँच घड़ियाँ कभी एक “तारीख़” में नहीं मिलाई जातीं। आरेख में केवल असली टूल और फ़ील्ड नाम हैं, इसलिए एक ही चित्र पाँचों भाषाओं के लिए काम करता है।*
@@ -217,7 +217,7 @@ cases/<caseId>/
 
 ## विकास
 
-![dsh-sherlock टेम्पोरल बेंचमार्क: 100 सिंथेटिक घटनाओं पर एक असली स्थानीय, बिना-नेटवर्क रन — 10 000 तारीख़ पार्स, 100 घटनाएँ जोड़ी और विश्लेषित, 100-प्रविष्टि टाइमलाइन, 200 अंतराल और 5 रिपोर्ट फ़ाइलें](docs/assets/dsh-sherlock-demo.gif)
+![dsh-sherlock टेम्पोरल बेंचमार्क: 100 सिंथेटिक घटनाओं पर एक असली स्थानीय, बिना-नेटवर्क रन — 10 000 तारीख़ पार्स, 100 घटनाएँ जोड़ी और विश्लेषित, 100-प्रविष्टि टाइमलाइन, 200 अंतराल और 5 रिपोर्ट फ़ाइलें](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-demo.gif)
 
 *एनिमेटेड: `npm run benchmark:temporal` का असली stdout, Node 24.22.1 पर बिना नेटवर्क (2026-11-21 को दोबारा चलाया गया)। समय मशीन के अनुसार बदलता है; गणनाएँ `CHRONO_BENCH_COUNT=100` से तय हैं।*
 

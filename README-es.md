@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-sherlock-hero-en-dark.webp">
-  <img src="docs/assets/dsh-sherlock-hero-en-light.webp" width="100%" alt="dsh-sherlock: un evento afirmado dos veces con fechas distintas — E event 2024-03-15 de a.example y 2024-03-20 de b.example — se convierte en un conflicto hard_time blocking con banda de evidencia low y estado contested; a la derecha están el id del conflicto, los cinco archivos del informe y las opciones de resolución">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-hero-en-light.webp" width="100%" alt="dsh-sherlock: un evento afirmado dos veces con fechas distintas — E event 2024-03-15 de a.example y 2024-03-20 de b.example — se convierte en un conflicto hard_time blocking con banda de evidencia low y estado contested; a la derecha están el id del conflicto, los cinco archivos del informe y las opciones de resolución">
 </picture>
 
 # dsh-sherlock
@@ -69,8 +69,8 @@ El informe muestra el vector y una banda (`low`/`medium`/`high`), no un único "
 Una conclusión negativa requiere una declaración de cobertura: qué se consultó, dónde, en qué ventana/idioma/ámbito de dominio, cuándo, cuántos resultados y qué fue inaccesible. `not checked`, `checked and not found`, `unreachable` e `insufficient evidence` son distintos.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-sherlock-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-sherlock-flow-v5-light.svg" width="100%" alt="dsh-sherlock estructura: una URL pública se congela en una instantánea con SHA-256, sus fechas declaradas se convierten en afirmaciones en bruto que llevan cinco relojes y un vector T-S-C-E, y el análisis determinista deriva conflictos, vacíos y cobertura antes de escribir un informe local; la herramienta nunca elige una fecha">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-flow-v5-light.svg" width="100%" alt="dsh-sherlock estructura: una URL pública se congela en una instantánea con SHA-256, sus fechas declaradas se convierten en afirmaciones en bruto que llevan cinco relojes y un vector T-S-C-E, y el análisis determinista deriva conflictos, vacíos y cobertura antes de escribir un informe local; la herramienta nunca elige una fecha">
 </picture>
 
 *Estructura: ingesta → afirmación → análisis; `conflicts[]`, `gaps[]` y `coverage` se calculan de forma determinista, y los cinco relojes nunca se colapsan en una sola “fecha”. Las etiquetas del diagrama son los nombres reales de las herramientas y de los campos, así que la misma imagen sirve para los cinco idiomas.*
@@ -217,7 +217,7 @@ Los datos upstream tienen licencia MIT; consulta `data/SHERLOCK-LICENSE` y `NOTI
 
 ## Desarrollo
 
-![dsh-sherlock benchmark temporal: una ejecución local real sin red sobre 100 eventos sintéticos — 10 000 análisis de fechas, 100 eventos añadidos y analizados, una línea de tiempo de 100 entradas, 200 vacíos y 5 archivos de informe](docs/assets/dsh-sherlock-demo.gif)
+![dsh-sherlock benchmark temporal: una ejecución local real sin red sobre 100 eventos sintéticos — 10 000 análisis de fechas, 100 eventos añadidos y analizados, una línea de tiempo de 100 entradas, 200 vacíos y 5 archivos de informe](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-demo.gif)
 
 *Animado: la salida real por stdout de `npm run benchmark:temporal` en Node 24.22.1 sin red (reejecutado el 2026-11-21). Los tiempos varían según la máquina; los recuentos están fijados por `CHRONO_BENCH_COUNT=100`.*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-sherlock-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-sherlock-hero-zh-light.webp" width="100%" alt="dsh-sherlock 配图：同一事件被两条断言写成不同日期——E event 2024-03-15（a.example）与 2024-03-20（b.example）——构成 hard_time blocking 冲突，证据 band low、状态 contested；右侧是冲突编号、五个报告文件与可选的解决路径">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-hero-zh-light.webp" width="100%" alt="dsh-sherlock 配图：同一事件被两条断言写成不同日期——E event 2024-03-15（a.example）与 2024-03-20（b.example）——构成 hard_time blocking 冲突，证据 band low、状态 contested；右侧是冲突编号、五个报告文件与可选的解决路径">
 </picture>
 
 # dsh-sherlock
@@ -63,8 +63,8 @@
 负向结论必须带覆盖声明：查了什么、在哪、时间窗/语言/域名范围、什么时候查、命中多少、哪些不可达。`未检查`、`已检查未发现`、`无法访问`、`证据不足`是四种不同状态。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-sherlock-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-sherlock-flow-v5-light.svg" width="100%" alt="dsh-sherlock 结构图：公开 URL 冻结为带 SHA-256 的快照，其声明的日期成为携带五条时钟与 T-S-C-E 向量的原始断言，再由确定性分析推导冲突、缺口与覆盖范围，最后写出本地报告；工具从不替用户选定日期">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-flow-v5-light.svg" width="100%" alt="dsh-sherlock 结构图：公开 URL 冻结为带 SHA-256 的快照，其声明的日期成为携带五条时钟与 T-S-C-E 向量的原始断言，再由确定性分析推导冲突、缺口与覆盖范围，最后写出本地报告；工具从不替用户选定日期">
 </picture>
 
 *结构：抓取 → 断言 → 分析；`conflicts[]`、`gaps[]` 与 `coverage` 全部由确定性计算得出，五条时钟绝不压成一个“日期”。图内只有工具名与字段名，五语共用同一张结构图。*
@@ -191,7 +191,7 @@ await tools.chrono_report({ case_id: c.caseId, audience: 'internal' })
 
 ## 开发
 
-![dsh-sherlock 时序基准：100 条合成事件的真实本地运行（不联网）——1 万次日期解析、100 个事件写入并分析、100 条时间线、200 个缺口与 5 个报告文件](docs/assets/dsh-sherlock-demo.gif)
+![dsh-sherlock 时序基准：100 条合成事件的真实本地运行（不联网）——1 万次日期解析、100 个事件写入并分析、100 条时间线、200 个缺口与 5 个报告文件](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-demo.gif)
 
 *动图是 `npm run benchmark:temporal` 的真实 stdout（Node 24.22.1，不联网；2026-11-21 复跑）。耗时随机器不同；计数由 `CHRONO_BENCH_COUNT=100` 固定。*
 
