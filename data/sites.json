@@ -10,7 +10,7 @@
     "excluded": 47,
     "nsfw": 19,
     "core": 45,
-    "effectiveDefault": 417,
+    "effectiveDefault": 418,
     "license": "MIT",
     "licenseFile": "data/SHERLOCK-LICENSE"
   },
@@ -131,7 +131,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "low",
-      "excluded": false,
+      "excluded": true,
       "hostKey": "apclips.com",
       "sampleUsername": "onlybbyraq"
     },
@@ -982,7 +982,7 @@
       "tags": [],
       "tier": "core",
       "reliability": "high",
-      "excluded": true,
+      "excluded": false,
       "hostKey": "www.blogger.com",
       "sampleUsername": "blue"
     },
@@ -1471,7 +1471,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "high",
-      "excluded": true,
+      "excluded": false,
       "hostKey": "www.championat.com",
       "sampleUsername": "blue"
     },
@@ -4175,7 +4175,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "medium",
-      "excluded": true,
+      "excluded": false,
       "hostKey": "cavalier.hudsonrock.com",
       "sampleUsername": "testadmin"
     },
@@ -5096,7 +5096,7 @@
       "tags": [],
       "tier": "core",
       "reliability": "medium",
-      "excluded": false,
+      "excluded": true,
       "hostKey": "linktr.ee",
       "sampleUsername": "anne"
     },
@@ -6836,7 +6836,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "medium",
-      "excluded": false,
+      "excluded": true,
       "hostKey": "www.pychess.org",
       "sampleUsername": "gbtami"
     },
@@ -8611,7 +8611,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "low",
-      "excluded": true,
+      "excluded": false,
       "hostKey": "www.tnaflix.com",
       "sampleUsername": "hacker"
     },
@@ -9418,7 +9418,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "medium",
-      "excluded": false,
+      "excluded": true,
       "hostKey": "en.wikipedia.org",
       "sampleUsername": "Hoadlck"
     },
@@ -10241,7 +10241,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "medium",
-      "excluded": true,
+      "excluded": false,
       "hostKey": "www.hunting.ru",
       "sampleUsername": "red"
     },
@@ -11223,7 +11223,7 @@
       "tags": [],
       "tier": "extended",
       "reliability": "low",
-      "excluded": false,
+      "excluded": true,
       "hostKey": "xhamster.com",
       "sampleUsername": "blue"
     },
