@@ -26,6 +26,7 @@
     "scripts/benchmark-temporal.mjs"
   ],
   "dsh": {
+    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
@@ -75,5 +76,9 @@
     "@types/node": "24.19.2",
     "oxlint": "1.92.0",
     "typescript": "7.0.2"
+  },
+  "author": {
+    "name": "PerryLink",
+    "url": "https://github.com/PerryLink"
   }
 }
