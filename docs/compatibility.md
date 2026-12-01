@@ -1,0 +1,33 @@
+# Compatibility
+
+Declared compatibility for this plugin, quoted verbatim from `package.json`.
+This file keeps no separate version matrix of its own.
+
+## Host (`@deepseek-ai/dsh`) and Node
+
+- `engines.dsh`: `>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0`
+- `engines.node`: `>=24.9.0 <25`
+- `peerDependencies`: none declared.
+
+## Client / host shape
+
+- `dsh.client`: absent → host-only plugin; no browser client bundle.
+
+## Upgrade policy
+
+- Minor follows the host: this plugin minor tracks the DSH minor line it targets.
+- Patch = fixes: patch releases fix bugs/docs and never change the declared host ranges.
+- Widening or narrowing a host range ships as a plugin minor.
+
+## Verification
+
+- `pnpm install`
+- `pnpm run check` — aggregate gate, declared in `package.json`.
+- `pnpm test` — `node --test test/*.test.js`
+
+## Known limitations
+
+- Manifest declarations only: no DSH release was installed, upgraded or downgraded
+  and run against this plugin in this pass.
+- No CI matrix tests every release admitted by the declared ranges.
+- No `peerDependencies` are declared; host API requirements are not expressed.
