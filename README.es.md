@@ -11,7 +11,7 @@
 
 *URLs → instantáneas congeladas + SHA-256 → afirmaciones de fecha en bruto con cinco relojes y un vector T-S-C-E → conflictos, vacíos y cobertura deterministas → un informe local. Informa de lo que la evidencia respalda y de lo que entra en conflicto; nunca emite un veredicto de verdadero/falso. No construye ni aloja ningún sitio web y no busca personas.*
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
