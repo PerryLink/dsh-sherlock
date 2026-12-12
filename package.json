@@ -1,6 +1,6 @@
 {
   "name": "dsh-sherlock",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Temporal evidence workbench for DeepSeek Harness; legacy username checks included.",
   "type": "module",
   "main": "index.js",
