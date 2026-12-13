@@ -219,6 +219,8 @@ The upstream data is MIT-licensed; see `data/SHERLOCK-LICENSE` and `NOTICE`. The
 
 ![dsh-sherlock temporal benchmark: a real local no-network run over 100 synthetic events — 10 000 date parses, 100 events added and analyzed, a 100-entry timeline, 200 gaps and 5 report files](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-demo.gif)
 
+*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
+
 *Animated: the real stdout of `npm run benchmark:temporal` on Node 24.22.1 with no network (re-run 2026-11-21). Timings vary per machine; the counts are fixed by `CHRONO_BENCH_COUNT=100`.*
 
 Requires Node 24.9+.
