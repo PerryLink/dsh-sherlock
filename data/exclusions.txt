@@ -1,9 +1,8 @@
+APClips
 Airliners
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
-Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -13,12 +12,13 @@ GeeksforGeeks
 HackerNews
 Hashnode
 Hubski
-HudsonRock
 Instapaper
+Linktree
 Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -29,19 +29,19 @@ Shelf
 SlideShare
 Splice
 Spotify
-TnAFlix
 Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
