@@ -1,6 +1,6 @@
 {
   "name": "dsh-sherlock",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "Temporal evidence workbench for DeepSeek Harness; legacy username checks included.",
   "type": "module",
   "main": "index.js",
@@ -19,7 +19,7 @@
     "icon.svg",
     "cordis.patch.yml",
     "README.md",
-    "README.zh.md",
+    "README-zh.md",
     "CHANGELOG.md",
     "LICENSE",
     "NOTICE",
