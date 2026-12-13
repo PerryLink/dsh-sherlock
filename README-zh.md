@@ -197,6 +197,12 @@ await tools.chrono_report({ case_id: c.caseId, audience: 'internal' })
 
 *动图是 `npm run benchmark:temporal` 的真实 stdout（Node 24.22.1，不联网；2026-11-21 复跑）。耗时随机器不同；计数由 `CHRONO_BENCH_COUNT=100` 固定。*
 
+**真实 DSH Web UI 截图**（2026-12-13，DSH 0.3.0-rc.1）：在隔离的 `DSH_HOME` 中用 `dsh plugin --profile web add` 安装本包、再以 `dsh web` 启动后拍下的 Plugins → Installed 插件详情页 —— 名称 Temporal evidence workbench、版本徽章 v0.5.8、包 id dsh-sherlock、描述、启用开关，以及真实的组件状态 `1 total · 1 running`。
+
+![dsh-sherlock 的真实 DSH Web UI 截图：Plugins → Installed 插件详情页，显示名称 Temporal evidence workbench、版本徽章 v0.5.8 与组件状态 1 total · 1 running](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-plugins-card-2026-12-13.png)
+
+*本图是真实 DSH Web UI 截图，不是渲染图；上方旧图仍标注为 Illustrative mockup 示意渲染。*
+
 需要 Node 24.9+。
 
 ```bash

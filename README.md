@@ -223,6 +223,12 @@ The upstream data is MIT-licensed; see `data/SHERLOCK-LICENSE` and `NOTICE`. The
 
 *Animated: the real stdout of `npm run benchmark:temporal` on Node 24.22.1 with no network (re-run 2026-11-21). Timings vary per machine; the counts are fixed by `CHRONO_BENCH_COUNT=100`.*
 
+**Real DSH Web UI screenshot** (2026-12-13, DSH 0.3.0-rc.1): the Plugins → Installed detail page after installing this package into an isolated `DSH_HOME` with `dsh plugin --profile web add` and serving it with `dsh web` — the name Temporal evidence workbench, the v0.5.8 badge, the package id dsh-sherlock, the description, the enable toggle and the Components status `1 total · 1 running`.
+
+![dsh-sherlock real DSH Web UI screenshot: the Plugins → Installed plugin detail page showing the name Temporal evidence workbench, the v0.5.8 badge and the component status 1 total · 1 running](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-plugins-card-2026-12-13.png)
+
+*This image is a real DSH Web UI screenshot, not a render; the older images above remain illustrative mockups.*
+
 Requires Node 24.9+.
 
 ```bash

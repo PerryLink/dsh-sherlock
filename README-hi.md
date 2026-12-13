@@ -223,6 +223,12 @@ cases/<caseId>/
 
 *एनिमेटेड: `npm run benchmark:temporal` का असली stdout, Node 24.22.1 पर बिना नेटवर्क (2026-11-21 को दोबारा चलाया गया)। समय मशीन के अनुसार बदलता है; गणनाएँ `CHRONO_BENCH_COUNT=100` से तय हैं।*
 
+**DSH वेब UI का वास्तविक स्क्रीनशॉट** (2026-12-13, DSH 0.3.0-rc.1): इस पैकेज को अलग `DSH_HOME` में `dsh plugin --profile web add` से इंस्टॉल करके `dsh web` से चलाने के बाद का Plugins → Installed प्लगइन विवरण पृष्ठ — नाम Temporal evidence workbench, संस्करण बैज v0.5.8, पैकेज id dsh-sherlock, विवरण, सक्रिय करने का टॉगल और कंपोनेंट स्थिति `1 total · 1 running`।
+
+![dsh-sherlock का वास्तविक DSH वेब UI स्क्रीनशॉट: Plugins → Installed प्लगइन विवरण पृष्ठ, जिसमें नाम Temporal evidence workbench, संस्करण बैज v0.5.8 और कंपोनेंट स्थिति 1 total · 1 running दिखती है](https://raw.githubusercontent.com/PerryLink/dsh-sherlock/main/docs/assets/dsh-sherlock-plugins-card-2026-12-13.png)
+
+*यह चित्र DSH वेब UI का वास्तविक स्क्रीनशॉट है, रेंडर नहीं; ऊपर के पुराने चित्र अभी भी इलस्ट्रेटिव मॉकअप हैं।*
+
 Node 24.9+ आवश्यक है।
 
 ```bash

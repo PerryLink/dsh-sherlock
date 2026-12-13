@@ -1,0 +1,35 @@
+[
+  {
+    "path": "docs/assets/dsh-sherlock-plugins-card-2026-12-13.png",
+    "kind": "plugins-card",
+    "real": true,
+    "illustrative": false,
+    "alt": "dsh-sherlock real DSH Web UI screenshot: the Plugins -> Installed plugin detail page showing the name Temporal evidence workbench, the v0.5.8 badge and the component status 1 total · 1 running",
+    "caption": "Real DSH Web UI screenshot (not a render): the Plugins -> Installed plugin detail page after installing dsh-sherlock into an isolated DSH_HOME and serving it with dsh web; the header shows the name Temporal evidence workbench, the v0.5.8 badge and the package id, the enable toggle is on, and the Components section reports 1 total · 1 running with its first component row visible.",
+    "captured_at": "2026-12-13T23:16:56+08:00",
+    "command": "dsh plugin --profile web add <repo>; dsh web --no-open; playwright click Plugins -> Installed card -> detail page",
+    "selector": "button.CHBlSW_panelRow[hasText=\"Plugins\"] -> [data-plugin-package=\"dsh-sherlock\"] -> detail page scroll container (scrolled 70px) ; [class*=\"sectionHead\"] [class*=\"sectionCount\"]",
+    "dsh_version": "0.3.0-rc.1",
+    "dsh_build": "0.3.0-rc.1-bb6cdc3-dirty",
+    "browser": "Chromium (Playwright 1.61.1) headless, --no-sandbox",
+    "viewport": "1440x900",
+    "display_name": "Temporal evidence workbench",
+    "version_displayed": "v0.5.8",
+    "components": "1 total · 1 running",
+    "assertions": {
+      "installed_card_present": true,
+      "detail_page_opened": true,
+      "name_matches_card": true,
+      "version_badge": "v0.5.8",
+      "components": "1 total · 1 running",
+      "components_total": 1,
+      "components_running": 1,
+      "components_all_running": true,
+      "png_1440x900": true,
+      "png_bytes_le_400k": true,
+      "page_errors": []
+    },
+    "image_sha256": "5fabede1d1b737a1847e7a4d9661242dd2ddf71b7a4a14cbca8293869db51f8c",
+    "image_bytes": 199182
+  }
+]

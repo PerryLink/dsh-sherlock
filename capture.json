@@ -1,0 +1,52 @@
+{
+  "schema": "dsh-capture/v1",
+  "repository": "dsh-sherlock",
+  "kind": "real-dsh-web-ui",
+  "real": true,
+  "captured_at": "2026-12-13T23:16:56+08:00",
+  "host": {
+    "dsh_version": "0.3.0-rc.1",
+    "dsh_build": "0.3.0-rc.1-bb6cdc3-dirty",
+    "browser": "Chromium (Playwright 1.61.1) headless, --no-sandbox",
+    "viewport": "1440x900",
+    "device_scale_factor": 1
+  },
+  "install": {
+    "command": "DSH_HOME=<isolated mktemp dir> node --import tsx/esm apps/cli/src/bin.ts plugin --profile web add --registry=https://registry.npmjs.org file:/mnt/d/Projects/dsh/plugins/dsh-sherlock",
+    "flavor": "file: local path (pnpm link; zero runtime dependencies)",
+    "profile": "web",
+    "isolation": "fresh isolated DSH_HOME per run; the root ~/.dsh is never written; the token is read from the server log and never echoed"
+  },
+  "serve": {
+    "command": "DSH_HOME=<same isolated dir> node --import tsx/esm apps/cli/src/bin.ts web --no-open --port 3533  # DSH checkout /home/yy/deepseek-harness @ bb6cdc3 (0.3.0-rc.1)"
+  },
+  "capture": {
+    "url": "http://127.0.0.1:3533/?token=<redacted>",
+    "selector_path": [
+      "button.CHBlSW_panelRow (text \"Plugins\")",
+      "[data-plugin-package=\"dsh-sherlock\"]",
+      "detail page scroll container (overflow-y: auto, width > 600) scrolled to 70px ; [class*=\"sectionHead\"] [class*=\"sectionCount\"]"
+    ],
+    "screenshot": "docs/assets/dsh-sherlock-plugins-card-2026-12-13.png",
+    "screenshot_sha256": "5fabede1d1b737a1847e7a4d9661242dd2ddf71b7a4a14cbca8293869db51f8c"
+  },
+  "assertions": {
+    "installed_card_present": true,
+    "detail_page_opened": true,
+    "name_matches_card": true,
+    "version_badge": "v0.5.8",
+    "components": "1 total · 1 running",
+    "components_total": 1,
+    "components_running": 1,
+    "components_all_running": true,
+    "png_1440x900": true,
+    "png_bytes_le_400k": true,
+    "page_errors": []
+  },
+  "installed_card_text": "Temporal evidence workbench\nTurn public URLs into a local, reviewable timeline with separated clocks, date conflicts, gaps, and a four-file report. No website, no people search, no true/false verdict.",
+  "current_version_text": "Current version | 0.5.8",
+  "detail_components_heading_y": 818,
+  "screenshots": [
+    "docs/assets/dsh-sherlock-plugins-card-2026-12-13.png"
+  ]
+}
