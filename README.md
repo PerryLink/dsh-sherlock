@@ -7,6 +7,8 @@
 
 # dsh-sherlock
 
+Current version `0.5.8`.
+
 **A temporal evidence workbench: one date is never one fact.**
 
 *URLs → frozen snapshots + SHA-256 → raw date assertions carrying five clocks and a T-S-C-E vector → deterministic conflicts, gaps and coverage → a local report. It reports what the evidence supports and what conflicts; it never issues a true/false verdict. It builds and hosts no website and searches for no people.*

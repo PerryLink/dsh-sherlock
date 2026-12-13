@@ -7,6 +7,8 @@
 
 # dsh-sherlock
 
+Versão atual `0.5.8`.
+
 **Uma bancada de evidência temporal: uma data nunca é um único fato.**
 
 *URLs → snapshots congelados + SHA-256 → afirmações de data em bruto com cinco relógios e um vetor T-S-C-E → conflitos, lacunas e cobertura determinísticos → um relatório local. Ele informa o que a evidência sustenta e o que entra em conflito; nunca emite um veredicto de verdadeiro/falso. Não constrói nem hospeda nenhum site e não procura pessoas.*

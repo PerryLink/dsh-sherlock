@@ -7,6 +7,8 @@
 
 # dsh-sherlock
 
+Versión actual `0.5.8`.
+
 **Un banco de trabajo de evidencia temporal: una fecha nunca es un solo hecho.**
 
 *URLs → instantáneas congeladas + SHA-256 → afirmaciones de fecha en bruto con cinco relojes y un vector T-S-C-E → conflictos, vacíos y cobertura deterministas → un informe local. Informa de lo que la evidencia respalda y de lo que entra en conflicto; nunca emite un veredicto de verdadero/falso. No construye ni aloja ningún sitio web y no busca personas.*
