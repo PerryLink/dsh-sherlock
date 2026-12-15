@@ -38,6 +38,14 @@ test('date parser keeps precision, intervals, and timezone provenance', () => {
   assert.equal(relative.earliest, '2024-03-19T09:30:00.000Z')
 })
 
+test('date parser rejects impossible calendar dates without guessing or throwing', () => {
+  assert.equal(parseDate('2026-02-31'), null)
+  assert.equal(parseDate('2026年13月1日'), null)
+  assert.equal(parseDate('Feb 31, 2026'), null)
+  assert.equal(parseDate('2025-02-29'), null)
+  assert.equal(parseDate('2024-02-29').precision, 'day')
+})
+
 test('HTML extraction separates published, updated, and observed candidates', async () => {
   const server = http.createServer((req, res) => {
     if (req.url === '/page') {
@@ -281,11 +289,80 @@ test('robots gate honours a simple Disallow and fails open on an unavailable fil
   try {
     const base = `http://127.0.0.1:${server.address().port}`
     clearRobotsCache()
-    assert.equal((await robotsAllowed(`${base}/private/page`, { timeoutMs: 1000 })).allowed, false)
-    assert.equal((await robotsAllowed(`${base}/public/page`, { timeoutMs: 1000 })).allowed, true)
+    assert.equal((await robotsAllowed(`${base}/private/page`, { timeoutMs: 1000, allowPrivateHosts: true })).allowed, false)
+    assert.equal((await robotsAllowed(`${base}/public/page`, { timeoutMs: 1000, allowPrivateHosts: true })).allowed, true)
     clearRobotsCache()
     const unavailable = await robotsAllowed('http://127.0.0.1:1/robots-unreachable', { timeoutMs: 200 })
     assert.equal(unavailable.allowed, true)
+  } finally {
+    await new Promise((resolve) => server.close(resolve))
+  }
+})
+
+test('robots gate treats an empty Disallow as no restriction', async () => {
+  const server = http.createServer((req, res) => {
+    if (req.url === '/robots.txt') {
+      res.writeHead(200, { 'content-type': 'text/plain' })
+      res.end('User-agent: *\nDisallow:\n')
+      return
+    }
+    res.writeHead(200).end('ok')
+  })
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
+  try {
+    const base = `http://127.0.0.1:${server.address().port}`
+    clearRobotsCache()
+    assert.equal((await robotsAllowed(`${base}/anything`, { timeoutMs: 1000, allowPrivateHosts: true })).allowed, true)
+  } finally {
+    await new Promise((resolve) => server.close(resolve))
+  }
+})
+
+test('robots gate refuses redirects into private hosts', async () => {
+  let privateHits = 0
+  const privateServer = http.createServer((req, res) => {
+    privateHits += 1
+    res.writeHead(200).end('User-agent: *\nDisallow: /\n')
+  })
+  await new Promise((resolve) => privateServer.listen(0, '127.0.0.1', resolve))
+  const redirectServer = http.createServer((req, res) => {
+    res.writeHead(302, { location: `http://127.0.0.1:${privateServer.address().port}/robots.txt` })
+    res.end()
+  })
+  await new Promise((resolve) => redirectServer.listen(0, '127.0.0.1', resolve))
+  try {
+    const base = `http://127.0.0.1:${redirectServer.address().port}`
+    clearRobotsCache()
+    await robotsAllowed(`${base}/x`, { timeoutMs: 1000, allowPrivateHosts: true })
+    assert.equal(privateHits, 0)
+  } finally {
+    await new Promise((resolve) => redirectServer.close(resolve))
+    await new Promise((resolve) => privateServer.close(resolve))
+  }
+})
+
+test('cached robots.txt is revalidated after its TTL', async () => {
+  let body = 'User-agent: *\nDisallow: /private\n'
+  let robotsFetches = 0
+  const server = http.createServer((req, res) => {
+    if (req.url === '/robots.txt') {
+      robotsFetches += 1
+      res.writeHead(200, { 'content-type': 'text/plain' })
+      res.end(body)
+      return
+    }
+    res.writeHead(200).end('ok')
+  })
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
+  try {
+    const base = `http://127.0.0.1:${server.address().port}`
+    clearRobotsCache()
+    assert.equal((await robotsAllowed(`${base}/private/page`, { timeoutMs: 1000, allowPrivateHosts: true })).allowed, false)
+    assert.equal((await robotsAllowed(`${base}/private/page`, { timeoutMs: 1000, allowPrivateHosts: true })).allowed, false)
+    assert.equal(robotsFetches, 1, 'second call uses the cache')
+    body = 'User-agent: *\nDisallow:\n'
+    assert.equal((await robotsAllowed(`${base}/private/page`, { timeoutMs: 1000, allowPrivateHosts: true, cacheTtlMs: 0 })).allowed, true)
+    assert.equal(robotsFetches, 2)
   } finally {
     await new Promise((resolve) => server.close(resolve))
   }

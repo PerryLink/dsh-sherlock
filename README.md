@@ -7,7 +7,7 @@
 
 # dsh-sherlock
 
-Current version `0.5.8`.
+Current version `0.5.9`.
 
 **A temporal evidence workbench: one date is never one fact.**
 
@@ -19,7 +19,7 @@ Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0%20AND%20MIT-blue.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%3E%3D24.9-brightgreen.svg)]()
+[![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-brightgreen.svg)]()
 
 </div>
 

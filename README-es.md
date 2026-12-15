@@ -7,7 +7,7 @@
 
 # dsh-sherlock
 
-Versión actual `0.5.8`.
+Versión actual `0.5.9`.
 
 **Un banco de trabajo de evidencia temporal: una fecha nunca es un solo hecho.**
 
@@ -19,7 +19,7 @@ Versión actual `0.5.8`.
 
 [![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0%20AND%20MIT-blue.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%3E%3D24.9-brightgreen.svg)]()
+[![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-brightgreen.svg)]()
 
 </div>
 
