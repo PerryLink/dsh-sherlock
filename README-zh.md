@@ -7,13 +7,13 @@
 
 # dsh-sherlock
 
-当前版本 `0.5.9`。
+当前版本 `0.5.10`。
 
 **时序证据工作台：一个日期从来不是一个事实。**
 
 *公开 URL → 冻结快照 + SHA-256 → 带五条时钟与 T-S-C-E 向量的原始日期断言 → 确定性的冲突、缺口与覆盖范围 → 本地报告。它报告证据支持什么、哪里冲突，从不给出真/假裁决。它不建站、不托管服务、不查人。*
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 [English](README.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -239,7 +239,7 @@ DSH_TOOLS_PATH=/path/to/dsh-tools/lib/index.js npm test
 
 ## 兼容性
 
-- DeepSeek Harness：`dsh-v0.3.0-rc.1`（2026-12-13 验证）
+- DeepSeek Harness：`dsh-v0.3.0-rc.4`（2026-12-18 验证）
 - Node 与运行时要求：见 `package.json#engines`；宿主契约见 `docs/compatibility.md`
 
 

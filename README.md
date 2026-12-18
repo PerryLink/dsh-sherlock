@@ -7,13 +7,13 @@
 
 # dsh-sherlock
 
-Current version `0.5.9`.
+Current version `0.5.10`.
 
 **A temporal evidence workbench: one date is never one fact.**
 
 *URLs → frozen snapshots + SHA-256 → raw date assertions carrying five clocks and a T-S-C-E vector → deterministic conflicts, gaps and coverage → a local report. It reports what the evidence supports and what conflicts; it never issues a true/false verdict. It builds and hosts no website and searches for no people.*
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -265,7 +265,7 @@ Apache-2.0 for the plugin code; MIT for the legacy Sherlock-derived data. See `L
 
 ## Compatibility
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)
+- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verified 2026-12-18)
 - Node and runtime requirements: see `package.json#engines`; host contract in `docs/compatibility.md`
 
 
