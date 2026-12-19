@@ -43,7 +43,7 @@ test('plugin display metadata points at packaged detail documents', () => {
 })
 
 test('skill is present and has the expected frontmatter name', () => {
-  const skill = readFileSync(path.join(root, 'skills/sherlock-osint/SKILL.md'), 'utf8')
+  const skill = readFileSync(path.join(root, 'skills/sherlock-osint/SKILL.md'), 'utf8').replace(/\r\n/g, '\n')
   assert.match(skill, /^---\nname: sherlock-osint\n/)
   assert.match(skill, /description:/)
 })
