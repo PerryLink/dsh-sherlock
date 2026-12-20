@@ -7,7 +7,7 @@
 
 # dsh-sherlock
 
-Current version `0.5.10`.
+Current version `0.5.11`.
 
 **A temporal evidence workbench: one date is never one fact.**
 
