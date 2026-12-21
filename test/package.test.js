@@ -23,7 +23,7 @@ test('package manifest is installable as a DSH bundle', () => {
 
 test('bundle patch, entry point, and declared files exist', () => {
   const patch = readFileSync(path.join(root, 'cordis.patch.yml'), 'utf8')
-  assert.match(patch, /id: dsh-sherlock/)
+  assert.match(patch, /id: perrylink-sherlock/)
   assert.match(patch, /name: dsh-sherlock/)
   assert.ok(existsSync(path.join(root, 'index.js')))
   for (const file of pkg.files) {
