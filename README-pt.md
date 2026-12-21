@@ -7,7 +7,7 @@
 
 # dsh-sherlock
 
-Versão atual `0.5.11`.
+Versão atual `0.5.12`.
 
 **Uma bancada de evidência temporal: uma data nunca é um único fato.**
 
