@@ -7,7 +7,7 @@
 
 # dsh-sherlock
 
-Versión actual `0.5.12`.
+Versión actual `0.5.13`.
 
 **Un banco de trabajo de evidencia temporal: una fecha nunca es un solo hecho.**
 

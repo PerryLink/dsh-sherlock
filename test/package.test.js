@@ -32,7 +32,7 @@ test('bundle patch, entry point, and declared files exist', () => {
 })
 
 test('plugin display metadata points at packaged detail documents', () => {
-  for (const [locale, detail] of [['en', 'docs/DETAIL.md'], ['zh', 'docs/DETAIL.zh.md']]) {
+  for (const [locale, detail] of [['en', 'README.md'], ['zh', 'README-zh.md']]) {
     const meta = JSON.parse(readFileSync(path.join(root, 'locale', `${locale}.json`), 'utf8')).meta
     assert.equal(meta.detail, detail)
     assert.ok(existsSync(path.join(root, detail)), `${detail} missing`)
