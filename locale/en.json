@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Temporal evidence workbench",
-    "description": "Turn public URLs into a local, reviewable timeline with separated clocks, date conflicts, gaps, and a four-file report. No website, no people search, no true/false verdict.",
-    "detail": "docs/DETAIL.md"
+    "description": "Turn public URLs into a local, reviewable timeline with frozen SHA-256 snapshots, five separated clocks, T-S-C-E evidence vectors, deterministic conflict and gap detection, and four-file local reports.",
+    "detail": "README.md"
   }
 }

@@ -27,6 +27,10 @@ Versión actual `0.5.12`.
 
 ---
 
+<!-- automd:npm-downloads -->
+> Descargas acumuladas en npm: **5,166** (2026-11-08 a 2026-12-21, [API oficial](https://api.npmjs.org/downloads/point/2026-11-08:2026-12-21/dsh-sherlock); conteo bruto de npm incl. CI/espejos/bots)
+<!-- /automd:npm-downloads -->
+
 ## Qué hace
 
 `chrono_case` → `chrono_ingest` / `chrono_feed` / `chrono_gdelt` / `chrono_archive` → `chrono_assert` → `chrono_analyze` → `chrono_report`
@@ -80,7 +84,7 @@ Una conclusión negativa requiere una declaración de cobertura: qué se consult
 ## Inicio rápido
 
 ```bash
-dsh plugin --profile <profile> add dsh-sherlock
+dsh plugin --profile web add dsh-sherlock
 ```
 
 Pídele a DSH:
@@ -174,33 +178,16 @@ No se crea ningún sitio web, servidor, cuenta ni base de datos externa. Los ID 
 
 ## Configuración
 
-```yaml
-- insert:
-    - id: dsh-sherlock
-      name: dsh-sherlock
-      config:
-        chronoRoot: .dsh-sherlock/chrono
-        chronoMaxSources: 50
-        chronoMaxBytes: 2097152
-        chronoTimeoutMs: 15000
-        chronoPerHostDelayMs: 250
-        chronoHonorRobots: true
-        # legacy username tools
-        defaultScope: core
-        maxSites: 120
-        concurrency: 10
-        perHostDelayMs: 350
-        timeoutMs: 10000
-        toolTimeoutMs: 180000
-        maxResponseBytes: 524288
-        maxVerify: 30
-        cacheTtlMs: 600000
-        includeNsfw: false
-        honorExclusions: true
-        allowPrivateHosts: false
-```
+La referencia completa de las 18 claves de configuración y sus valores predeterminados se documenta en [docs/configuration.md](docs/configuration.md).
 
-Las herramientas temporales rechazan hosts privados/loopback. `allowPrivateHosts` pertenece a la ruta legacy solo para pruebas; no lo habilites en un perfil.
+| Clave | Valor por defecto | Descripción |
+| :--- | :--- | :--- |
+| `chronoRoot` | `.dsh-sherlock/chrono` | Directorio raíz para instantáneas de casos e informes locales |
+| `chronoMaxSources` | `100` | Número máximo de fuentes congeladas por caso |
+| `chronoMaxBytes` | `2097152` | Límite de bytes descargados por fuente |
+| `chronoTimeoutMs` | `15000` | Tiempo de espera de la descarga de red en milisegundos |
+| `chronoPerHostDelayMs` | `500` | Retardo cortés por host entre descargas consecutivas |
+| `chronoHonorRobots` | `true` | Respeta las directivas `robots.txt` del objetivo durante la ingesta |
 
 ## Seguridad y límites
 

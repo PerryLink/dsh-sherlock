@@ -27,6 +27,10 @@
 
 ---
 
+<!-- automd:npm-downloads -->
+> npm कुल डाउनलोड: **5,166** (2026-11-08 से 2026-12-21, [आधिकारिक API](https://api.npmjs.org/downloads/point/2026-11-08:2026-12-21/dsh-sherlock); npm आधिकारिक गणना, CI/मिरर/बॉट सहित)
+<!-- /automd:npm-downloads -->
+
 ## यह क्या करता है
 
 `chrono_case` → `chrono_ingest` / `chrono_feed` / `chrono_gdelt` / `chrono_archive` → `chrono_assert` → `chrono_analyze` → `chrono_report`
@@ -80,7 +84,7 @@
 ## त्वरित शुरुआत
 
 ```bash
-dsh plugin --profile <profile> add dsh-sherlock
+dsh plugin --profile web add dsh-sherlock
 ```
 
 DSH से कहें:
@@ -174,33 +178,16 @@ cases/<caseId>/
 
 ## कॉन्फ़िगरेशन
 
-```yaml
-- insert:
-    - id: dsh-sherlock
-      name: dsh-sherlock
-      config:
-        chronoRoot: .dsh-sherlock/chrono
-        chronoMaxSources: 50
-        chronoMaxBytes: 2097152
-        chronoTimeoutMs: 15000
-        chronoPerHostDelayMs: 250
-        chronoHonorRobots: true
-        # legacy username tools
-        defaultScope: core
-        maxSites: 120
-        concurrency: 10
-        perHostDelayMs: 350
-        timeoutMs: 10000
-        toolTimeoutMs: 180000
-        maxResponseBytes: 524288
-        maxVerify: 30
-        cacheTtlMs: 600000
-        includeNsfw: false
-        honorExclusions: true
-        allowPrivateHosts: false
-```
+पूर्ण 18-कुंजी कॉन्फ़िगरेशन संदर्भ और डिफ़ॉल्ट [docs/configuration.md](docs/configuration.md) में दस्तावेज़ित हैं।
 
-टेम्पोरल टूल निजी/लूपबैक होस्ट अस्वीकार करते हैं। `allowPrivateHosts` केवल-परीक्षण वाले legacy पथ का है; इसे किसी प्रोफ़ाइल में सक्षम न करें।
+| कुंजी | डिफ़ॉल्ट | विवरण |
+| :--- | :--- | :--- |
+| `chronoRoot` | `.dsh-sherlock/chrono` | स्थानीय केस स्नैपशॉट और रिपोर्ट की रूट डायरेक्टरी |
+| `chronoMaxSources` | `100` | प्रति केस अधिकतम जमे हुए स्रोत |
+| `chronoMaxBytes` | `2097152` | प्रति-स्रोत डाउनलोड बाइट सीमा |
+| `chronoTimeoutMs` | `15000` | नेटवर्क फ़ेच का टाइमआउट (मिलीसेकंड) |
+| `chronoPerHostDelayMs` | `500` | लगातार फ़ेच के बीच प्रति-होस्ट शालीन विलंब |
+| `chronoHonorRobots` | `true` | इनजेशन के दौरान लक्ष्य के `robots.txt` निर्देशों का पालन करें |
 
 ## सुरक्षा और सीमाएँ
 

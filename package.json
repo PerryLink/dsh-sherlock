@@ -49,14 +49,11 @@
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
-    "sherlock",
-    "osint",
-    "username",
-    "social-media",
-    "reconnaissance",
     "temporal-evidence",
     "timeline",
     "evidence",
+    "verification",
+    "sherlock",
     "research"
   ],
   "license": "Apache-2.0 AND MIT",
