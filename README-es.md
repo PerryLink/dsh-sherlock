@@ -7,13 +7,13 @@
 
 # dsh-sherlock
 
-Versión actual `0.5.13`.
+Versión actual `0.5.14`.
 
 **Un banco de trabajo de evidencia temporal: una fecha nunca es un solo hecho.**
 
 *URLs → instantáneas congeladas + SHA-256 → afirmaciones de fecha en bruto con cinco relojes y un vector T-S-C-E → conflictos, vacíos y cobertura deterministas → un informe local. Informa de lo que la evidencia respalda y de lo que entra en conflicto; nunca emite un veredicto de verdadero/falso. No construye ni aloja ningún sitio web y no busca personas.*
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
+Última verificación: DeepSeek Harness `dsh-v0.4.0-alpha.1` (2026-12-24).
 
 [English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -252,7 +252,7 @@ Apache-2.0 para el código del plugin; MIT para los datos derivados del Sherlock
 
 ## Compatibilidad
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verificado el 2026-12-18)
+- DeepSeek Harness: `dsh-v0.4.0-alpha.1` (verificado el 2026-12-18)
 - Requisitos de Node y runtime: ver `package.json#engines`; contrato del host en `docs/compatibility.md`
 
 
