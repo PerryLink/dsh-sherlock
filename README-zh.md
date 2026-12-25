@@ -4,7 +4,7 @@
 
 [English](README.md) · [简体中文](README-zh.md) · [快速上手](#快速上手) · [配置](#配置) · [FAQ](#faq)
 
-[![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-Apache%202.0%20AND%20MIT-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-brightgreen.svg)](#兼容性)
+[![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-brightgreen.svg)](#兼容性)
 
 ![dsh-sherlock 在 DeepSeek Harness 插件列表中的真实卡片截图](docs/assets/dsh-sherlock-plugins-card-2026-12-13.png)
 
@@ -74,7 +74,7 @@ dsh plugin --profile web add dsh-sherlock
 ## 兼容性
 
 <!-- automd:compat -->
-DSH `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 双重许可 `Apache-2.0 AND MIT` · 最近核验 `dsh-v0.4.0-alpha.1`（2026-12-24）
+DSH `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · 最近核验 `dsh-v0.4.0-alpha.1`（2026-12-24）
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -104,7 +104,7 @@ pnpm run check
 npm run benchmark:temporal
 ```
 
-许可证：[Apache-2.0 AND MIT](LICENSE)。
+许可证：[Apache-2.0](LICENSE)；旧版 Sherlock 派生数据仍为 MIT（见 NOTICE）。
 
 <!-- automd:footer -->
 © PerryLink · [GitHub](https://github.com/PerryLink/dsh-sherlock)
