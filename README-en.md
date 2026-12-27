@@ -2,7 +2,7 @@
 
 **A temporal evidence workbench: one date is never one fact.**
 
-[English](README.md) · [简体中文](README-zh.md) · [Quick Start](#quick-start) · [Configuration](#configuration) · [FAQ](#faq)
+[English](README-en.md) · [简体中文](README-zh.md) · [Quick Start](#quick-start) · [Configuration](#configuration) · [FAQ](#faq)
 
 [![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-brightgreen.svg)](#compatibility)
 
@@ -74,7 +74,7 @@ Full 18-key configuration reference and defaults are documented in [docs/configu
 ## Compatibility
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Last verified on `dsh-v0.4.0-rc.1` (2026-12-24)
+DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · Last verified on `dsh-v0.4.0-rc.1` (2026-12-24)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
