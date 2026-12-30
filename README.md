@@ -1,12 +1,10 @@
 # dsh-sherlock
 
-[简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
-
 **时间线证据工作台：一个日期从来不等于一个事实。**
 
-[English](README-en.md) · [简体中文](README-zh.md) · [快速上手](#快速上手) · [配置](#配置) · [FAQ](#faq)
+**简体中文** · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md) · [快速上手](#快速上手) · [配置](#配置) · [FAQ](#faq)
 
-[![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-brightgreen.svg)](#兼容性)
+[![CI](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-sherlock/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?style=flat-square&labelColor=2B3245)](#兼容性)
 
 ![dsh-sherlock 在 DeepSeek Harness 插件列表中的真实卡片截图](docs/assets/dsh-sherlock-plugins-card-2026-12-13.png)
 
@@ -15,7 +13,7 @@
 
 ### 装完后第一句试试
 
-> 使用 dsh-sherlock 对当前工作区执行一次快速检查并输出结构化摘要。
+> 使用 `/chrono new-case --title "产品发布时间线核验"` 创建一个本地时间线案件，并把这两条公开公告 URL 冻结为 SHA-256 快照后分析发布时间与事件时间是否存在冲突。
 
 ## 简介
 
@@ -86,7 +84,7 @@ dsh plugin --profile web add dsh-sherlock
 ## 兼容性
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · 最近核验 `dsh-v0.4.0-rc.1`（2026-12-24）
+DSH `>=0.4.0-rc.1 <0.5.0-0`（已对齐 `0.4.1-alpha.1` PTC 默认模式：17 个 `chrono_*` 工具支持结构化 `output.schema`，只读采集/分析工具标注 `isConcurrencySafe`）· Node `^24.22.3 || >=26.13.1` · Apache-2.0 · 最近核验 `dsh-v0.4.1-alpha.1`（2026-12-29）
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
