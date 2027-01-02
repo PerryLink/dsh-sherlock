@@ -19,12 +19,20 @@
     "icon.svg",
     "cordis.patch.yml",
     "README.md",
-    "README-zh.md",
+    "README-zh-TW.md",
+    "README-en.md",
+    "README-ja.md",
+    "README-ko.md",
+    "README-hi.md",
+    "README-es.md",
+    "README-pt.md",
+    "README-fr.md",
+    "README-de.md",
+    "README-ru.md",
     "CHANGELOG.md",
     "LICENSE",
     "NOTICE",
-    "scripts/benchmark-temporal.mjs",
-    "README-en.md"
+    "scripts/benchmark-temporal.mjs"
   ],
   "dsh": {
     "manifestVersion": 1,
@@ -45,7 +53,8 @@
   "scripts": {
     "coverage": "node --test --experimental-test-coverage test/*.test.js",
     "test": "node --test test/*.test.js",
-    "check": "node scripts/validate-data.mjs && npm run typecheck && npm run lint && npm test && npm run pack:check",
+    "check:readmes": "node scripts/check-readme-sync.mjs",
+    "check": "node scripts/validate-data.mjs && npm run check:readmes && npm run typecheck && npm run lint && npm test && npm run pack:check",
     "typecheck": "tsc -p tsconfig.json",
     "lint": "oxlint lib scripts test index.js",
     "gate": "npm run check && npm run typecheck && npm run lint && npm test && npm run pack:check",

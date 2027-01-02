@@ -2,6 +2,6 @@
   "meta": {
     "title": "时序证据工作台",
     "description": "将公开 URL 转化为本地可复核时间线：冻结文本快照与 SHA-256，分离五维时钟与 T-S-C-E 证据向量，确定性识别日期冲突、缺口与覆盖范围并导出四件套本地报告。",
-    "detail": "README-zh.md"
+    "detail": "docs/MARKET-zh.md"
   }
 }

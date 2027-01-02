@@ -2,6 +2,6 @@
   "meta": {
     "title": "Temporal evidence workbench",
     "description": "Turn public URLs into a local, reviewable timeline with frozen SHA-256 snapshots, five separated clocks, T-S-C-E evidence vectors, deterministic conflict and gap detection, and four-file local reports.",
-    "detail": "README.md"
+    "detail": "docs/MARKET-en.md"
   }
 }
